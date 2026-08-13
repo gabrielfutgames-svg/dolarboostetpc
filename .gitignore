@@ -1,0 +1,14 @@
+# Segredos — nunca subir para o repositorio
+.env
+.env.*
+*.token
+*.key
+*.pem
+secrets.*
+credenciais.*
+
+# Sistema / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
